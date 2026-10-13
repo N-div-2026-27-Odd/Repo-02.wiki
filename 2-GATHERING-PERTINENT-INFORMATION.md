@@ -15,3 +15,67 @@ Automation | Programmed movement and task sequences
 Maintenance | Easy cleaning and component replacement
 
 </div><p class="w6asjq_TextBase _85PZeG_Text" data-d-text-flow="" data-d-component="text"><span class="w6asjq_TextBase _85PZeG_Text" data-d-text-flow="" data-d-component="text" data-d-default-strong="" data-d-inline="">Important:</span> This is a prototype example, not a complete tested robot program. The ultrasonic sensor's distance condition is only a basic obstacle check; it does not detect whether the pooja area is clear of all hazards. Use a separate, suitable power supply for the servos, connect the grounds together, and do not connect a real bell or motor directly to an ESP32 GPIO pin. Keep moving parts away from flames and hot aarti lamps.</p><p class="w6asjq_TextBase _85PZeG_Text" data-d-text-flow="" data-d-component="text"><span class="w6asjq_TextBase _85PZeG_Text" data-d-text-flow="" data-d-component="text" data-d-default-strong="" data-d-inline=""
+
+
+
+/*
+PROJECT NAME: PUJARI BOT
+
+1. PROJECT INTRODUCTION
+The Pujari Bot is a robotic assistant designed to
+help with temple पूजा activities using automation.
+
+2. KEY FEATURES
+- Automatic movement
+- Obstacle detection
+- Mantra playback
+- Robotic arm movement
+- Flower offering assistance
+- Voice commands (optional)
+- Display system (optional)
+- Automatic control
+- Safety system
+
+3. HARDWARE USED
+- Arduino Uno / ESP32
+- Ultrasonic sensor
+- IR sensor
+- DC motors
+- Motor driver
+- Servo motors
+- Robotic gripper
+- Speaker
+- Microphone (optional)
+- LCD display (optional)
+- Battery
+- Chassis and wheels
+- Wires and switches
+- Flower tray
+
+4. TECHNOLOGY USED
+- Embedded Systems
+- Arduino IDE
+- Embedded C/C++
+- Sensor Technology
+- Motor Control
+- Audio Technology
+- Bluetooth / Wi-Fi (optional)
+- Artificial Intelligence (optional)
+
+5. ESTIMATED PROJECT BUDGET
+
+Arduino-compatible board : Rs. 400
+Ultrasonic sensor        : Rs. 100
+IR sensor                : Rs.  50
+Chassis and DC motors    : Rs. 500
+Motor driver             : Rs. 150
+Servo motors             : Rs. 400
+Speaker and audio module: Rs. 200
+Battery and holder       : Rs. 300
+Wires and switches       : Rs. 200
+Body and flower tray     : Rs. 400
+Miscellaneous expenses   : Rs. 300
+
+TOTAL ESTIMATED BUDGET   : Rs. 3000
+*/
+
