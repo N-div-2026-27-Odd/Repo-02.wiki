@@ -8,3 +8,5 @@ Robot base and wheels
 Battery
 
 <img width="657" height="431" alt="Screenshot 2026-11-15 191850" src="https://github.com/user-attachments/assets/24c46a0b-998f-4f38-bb41-8609534ff9fc" />
+
+<img width="808" height="710" alt="Screenshot 2026-11-15 200917" src="https://github.com/user-attachments/assets/38bf4d64-b4c5-42f4-b0c0-4c8f344cb0ac" />
