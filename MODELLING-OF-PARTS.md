@@ -15,6 +15,8 @@ Geneva wheel
 
 <img width="851" height="573" alt="Screenshot 2026-11-18 154149" src="https://github.com/user-attachments/assets/8ae3a2eb-3688-4a76-be9f-5f32910139ec" />
 
+<img width="822" height="492" alt="Screenshot 2026-11-18 155455" src="https://github.com/user-attachments/assets/c67532ae-58ca-48f7-aef5-3dedf9f35f4d" />
+
 Bill of materials
 
 
