@@ -2,7 +2,7 @@
 <img width="1118" height="650" alt="Screenshot 2026-11-15 183321" src="https://github.com/user-attachments/assets/2f3ce077-c47d-4e63-ac7d-09559910ec7f" />
 
 <img width="958" height="551" alt="Screenshot 2026-11-15 183350" src="https://github.com/user-attachments/assets/6c78951d-d938-4cbe-b172-91a5cf96e1bb" />
-<img width="298" height="282" alt="Screenshot 7777" src="https://github.com/user-attachments/assets/33e7d20e-e58c-4134-8642-3f817e18dba8" />
+
 <img width="1373" height="760" alt="Screenshot 2026-11-15 183430" src="https://github.com/user-attachments/assets/5607b9d5-c3ef-4bbd-adca-717f799978d9" />
 
 Battery
@@ -16,6 +16,9 @@ Geneva wheel
 <img width="851" height="573" alt="Screenshot 2026-11-18 154149" src="https://github.com/user-attachments/assets/8ae3a2eb-3688-4a76-be9f-5f32910139ec" />
 
 <img width="1228" height="600" alt="Screenshot (707)" src="https://github.com/user-attachments/assets/3d45e279-bb4a-40f1-9a96-5763f3cd10da" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-25 145124" src="https://github.com/user-attachments/assets/3d2de4dd-f5f7-4d1d-a387-1072353af78c" />
+
 
 
 Bill of materials
