@@ -33,29 +33,14 @@ Bill of materials
     <td colspan="6" class="bold">A] MAIN MECHANISM PARTS</td>
   </tr>
   <tr><td>1</td><td>Geneva Wheel</td><td>Acrylic 6mm, Dia 6 cm, 4-Slot, Laser Cut</td><td class="center">1</td><td class="right">750</td><td class="right">750</td></tr>
-  <tr><td>2</td><td>Crank Handle</td><td>MS L-type, 4cm Handle + 5cm Arm</td><td class="center">1</td><td class="right">250</td><td class="right">250</td></tr>
-  <tr><td>3</td><td>Flow Arm - Articulated</td><td>Aluminium 2-Link, 6+6=12 cm with bearings</td><td class="center">1 Set</td><td class="right">1200</td><td class="right">1200</td></tr>
-  <tr><td>4</td><td>Aarti Plate</td><td>SS Plate, Dia 8 cm, Thickness 0.3 cm</td><td class="center">1</td><td class="right">350</td><td class="right">350</td></tr>
   <tr><td>5</td><td>Rotating Loop Assembly</td><td>SS Wire Flower, Dia 10 cm, Hub 2 cm, 8 Petals</td><td class="center">1</td><td class="right">550</td><td class="right">550</td></tr>
-  
-  <tr><td colspan="6" class="bold">B] BASE & LOCOMOTION</td></tr>
-  <tr><td>6</td><td>Base / Chassis</td><td>Wooden/Acrylic, 18 x 12 x 8 cm</td><td class="center">1</td><td class="right">900</td><td class="right">900</td></tr>
   <tr><td>7</td><td>Wheels with DC Gear Motor</td><td>Rubber Wheel Dia 6.5cm + 100 RPM Motor</td><td class="center">2 Set</td><td class="right">700</td><td class="right">1400</td></tr>
-  <tr><td>8</td><td>Caster Wheel</td><td>Front Support</td><td class="center">1</td><td class="right">150</td><td class="right">150</td></tr>
-
-  <tr><td colspan="6" class="bold">C] ELECTRONICS & SENSORS</td></tr>
-  <tr><td>9</td><td>Obstacle Sensor</td><td>HC-SR04 Ultrasonic, 4.5 x 2.0 cm</td><td class="center">2</td><td class="right">160</td><td class="right">320</td></tr>
+  
   <tr><td>10</td><td>Arduino UNO R3</td><td>Main Controller</td><td class="center">1</td><td class="right">1750</td><td class="right">1750</td></tr>
   <tr><td>11</td><td>Motor Driver</td><td>L298N - 2A Dual</td><td class="center">1</td><td class="right">380</td><td class="right">380</td></tr>
-  <tr><td>12</td><td>Servo Motor</td><td>MG995 - 10kg for Flow Arm</td><td class="center">1</td><td class="right">650</td><td class="right">650</td></tr>
-  <tr><td>13</td><td>Stepper Motor + Driver</td><td>Nema 17 + A4988 for Loop</td><td class="center">1 Set</td><td class="right">1200</td><td class="right">1200</td></tr>
+  ma 17 + A4988 for Loop</td><td class="center">1 Set</td><td class="right">1200</td><td class="right">1200</td></tr>
   <tr><td>14</td><td>Battery & Power</td><td>12V Li-ion 2200mAh + 9V + Holder</td><td class="center">1 Set</td><td class="right">1450</td><td class="right">1450</td></tr>
 
-  <tr><td colspan="6" class="bold">D] OTHER & ASSEMBLY</td></tr>
-  <tr><td>15</td><td>Diya Holder</td><td>Brass Cup</td><td class="center">1</td><td class="right">180</td><td class="right">180</td></tr>
-  <tr><td>16</td><td>Misc Hardware</td><td>Wires, Screws, Bearings, Shaft</td><td class="center">1 Lot</td><td class="right">950</td><td class="right">950</td></tr>
-  <tr><td>17</td><td>Breadboard + Jumpers</td><td>Connection Kit</td><td class="center">1 Lot</td><td class="right">320</td><td class="right">320</td></tr>
-  <tr><td>18</td><td>Fabrication Charges</td><td>Laser Cut, 3D Print, Assembly</td><td class="center">-</td><td class="right">2500</td><td class="right">2500</td></tr>
 
   <tr><td colspan="5" class="right bold">SUB TOTAL</td><td class="right bold">16,050</td></tr>
   <tr><td colspan="5" class="right">GST / Transport 10%</td><td class="right">1,605</td></tr>
