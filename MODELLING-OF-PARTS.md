@@ -13,5 +13,15 @@ Battery
 
 <img width="1920" height="1080" alt="Screenshot 2026-11-25 145124" src="https://github.com/user-attachments/assets/3d2de4dd-f5f7-4d1d-a387-1072353af78c" />
 
+## 6. Bill of Materials (BOM)
 
+| Sl. No. | Component Name | Quantity | Purpose | Amount (₹) |
+|:---:|---|:---:|---|:---:|
+| 1 | Geneva Wheel | 1 | Provides intermittent rotational motion | 100 |
+| 2 | Gear | 1 | Transmits rotational motion | 50 |
+| 3 | DC Motor | 2 | Provides mechanical movement | 200 |
+| 4 | DC Motor Holder | 2 | Holds the DC motors in position | 40 |
+| 5 | Motor Driver | 1 | Controls motor speed and direction | 100 |
+| 6 | Decorative Items | As required | Enhances the appearance of the Poojari Bot | 100 |
+| | **Total** | | | **590** |
 
